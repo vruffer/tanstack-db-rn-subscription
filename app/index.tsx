@@ -12,7 +12,6 @@ export default function Index() {
         alignItems: 'center',
       }}
     >
-      <Text>Edit app/index.tsx to edit this screen.</Text>
       <Button
         onPress={() => {
           facts.cleanup();
